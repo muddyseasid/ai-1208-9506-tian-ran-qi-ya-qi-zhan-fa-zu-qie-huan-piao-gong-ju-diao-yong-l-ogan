@@ -1,0 +1,43 @@
+{
+  "intake": {
+    "max_session_buffer_bytes": 65536,
+    "max_line_bytes": 16384,
+    "max_global_pending_bytes": 524288,
+    "max_active_sessions": 64
+  },
+  "lexer": {
+    "max_nesting_depth": 16,
+    "max_string_chars": 8192,
+    "max_keys_per_object": 64
+  },
+  "fsm": {
+    "max_steps_per_stage": 24,
+    "max_repeat_same_tool": 4,
+    "require_equalize_above_diff_mpa": 0.35
+  },
+  "default_station": {
+    "station_id": "ST-ZHONGWEI-01",
+    "station_name": "中卫压气站一号压缩机区",
+    "matrix_version": "IMX-2026.01",
+    "max_diff_pressure_mpa": 0.35,
+    "min_pipe_pressure_mpa": 1.2,
+    "max_pipe_pressure_mpa": 10.5,
+    "vent_max_upstream_mpa": 0.85,
+    "bypass_pairs": {
+      "MV-IN-101": "BV-101",
+      "MV-OUT-102": "BV-102"
+    },
+    "vent_isolation_map": {
+      "VV-103": ["MV-IN-101", "MV-OUT-102"]
+    },
+    "initial_valves": {
+      "MV-IN-101": "CLOSED",
+      "MV-OUT-102": "CLOSED",
+      "BV-101": "CLOSED",
+      "BV-102": "CLOSED",
+      "VV-103": "CLOSED",
+      "ASV-104": "OPEN",
+      "SDV-105": "OPEN"
+    }
+  }
+}

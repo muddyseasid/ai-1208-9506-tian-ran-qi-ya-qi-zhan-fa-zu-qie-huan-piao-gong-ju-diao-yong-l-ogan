@@ -1,0 +1,14 @@
+[build-system]
+requires = []
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gas-valve-ticket"
+version = "0.1.0"
+description = "Natural gas compressor station valve switching ticket streaming parser and interlock verifier"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+gas-valve-ticket = "gas_valve_ticket.cli:main"

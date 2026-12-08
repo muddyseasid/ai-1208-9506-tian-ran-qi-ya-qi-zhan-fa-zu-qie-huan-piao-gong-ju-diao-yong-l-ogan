@@ -1,0 +1,3 @@
+# Pure Python 3.11 standard library runtime — no external package dependencies required.
+# All streaming parsing, interlock evaluation, SQLite WAL storage, CLI, and HTTP serving
+# run directly on the Python 3.11 standard library.
